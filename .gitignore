@@ -1,0 +1,41 @@
+## Build artifacts
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.cache
+.vs/
+.idea/
+
+## Environment files
+appsettings.Development.json
+appsettings.Production.json
+*.secrets.json
+secrets.json
+.env
+.env.local
+
+## Logs
+logs/
+*.log
+
+## Database
+*.mdf
+*.ldf
+*.sdf
+*.db
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## IDE
+.vscode/
+*.code-workspace
+
+## Test
+TestResults/
+*.trx
+*.coverage
+EOF
